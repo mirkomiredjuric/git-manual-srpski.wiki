@@ -1,10 +1,12 @@
-# Uvod
+                                                            Uvod
 
 Git kao sastavni deo Linux-a primenjuje način zadavanja komandi u shell-u. 
 Isto tako, poštuje i file system system nomenklaturu. 
 Za razliku od Windows-a, nazivi fajlova su case-sensitive.
 
-`ls ` -  izlistava sadrzaj foldera u kome se nalazimo, bilo to da se unutra nalaze folderi ili faljlovi, sve ih prikazuje. Postoje razne kombinacije sa “ls”, kao sto su “ls -l”, “ls -a”.
+`ls ` -  izlistava sadrzaj foldera u kome se nalazimo, bilo to da se unutra nalaze folderi ili faljlovi, sve ih prikazuje. 
+Postoje razne kombinacije sa `ls`, kao sto su `ls -l`, `ls -a`.
+
 One pored toga sto prikazuju sadrzaj foldera, prikazuju datum kreiranja/menjanja sadrzaja, da li je folder/fajl read-only, skrivene fajlove itd, itd...
 `history`  - ispisuje listu komandi koju su se izvrsile kroz terminal
 `mkdir`  -  pravi novi folder
